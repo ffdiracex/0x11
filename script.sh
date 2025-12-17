@@ -1,16 +1,11 @@
 #!/usr/bin/env bash
 
-# ============================================
-# Expert Arch Linux Installation Script
-# For kernel developers and system programmers
-# ============================================
+
 
 set -euo pipefail
 trap 'cleanup' EXIT INT TERM
 
-# ============================================
-# EXPERT CONFIGURATION
-# ============================================
+
 
 # Disk and partitioning
 DISK="/dev/nvme0n1"
